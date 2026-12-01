@@ -94,15 +94,6 @@
       "BannerEventTagPosition": -1
     },
     {
-      "BannerOrder": 6,
-      "StartDate": "2026-11-24T11:10:00",
-      "EndDate": "2026-12-01T03:49:59",
-      "Url": "https://ba.dn.nexoncdn.co.kr/p6tei/",
-      "FileName": "TimeAttack2.png",
-      "BannerType": 26,
-      "BannerEventTagPosition": 1
-    },
-    {
       "BannerOrder": 7,
       "StartDate": "2026-12-01T11:00:00",
       "EndDate": "2026-12-08T03:49:59",
