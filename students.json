@@ -2,11 +2,13 @@
   {
     "LinkedLobbyBannerId": 746,
     "CharacterId": 10149,
-    "DevName": "CH0368"
+    "DevName": "CH0368",
+    "CollectionBGTexturePath": "UIs/01_Common/14_CharacterCollect/BG_OdysseyWharf"
   },
   {
     "LinkedLobbyBannerId": 747,
     "CharacterId": 10150,
-    "DevName": "CH0369"
+    "DevName": "CH0369",
+    "CollectionBGTexturePath": "UIs/01_Common/14_CharacterCollect/BG_OdysseyWharf"
   }
 ]
