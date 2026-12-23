@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "LinkedLobbyBannerId": 748,
+    "CharacterId": 20061,
+    "DevName": "CH0328",
+    "CollectionBGTexturePath": "UIs/01_Common/14_CharacterCollect/BG_Swimsuit_Collection"
+  },
+  {
+    "LinkedLobbyBannerId": 749,
+    "CharacterId": 10123,
+    "DevName": "CH0295",
+    "CollectionBGTexturePath": "UIs/01_Common/14_CharacterCollect/BG_PrivateBeach_Campfire_Collection"
+  },
+  {
+    "LinkedLobbyBannerId": 750,
+    "CharacterId": 10124,
+    "DevName": "CH0291",
+    "CollectionBGTexturePath": "UIs/01_Common/14_CharacterCollect/BG_PrivateBeach_Campfire_Collection"
+  },
+  {
+    "LinkedLobbyBannerId": 751,
+    "CharacterId": 10097,
+    "DevName": "CH0216",
+    "CollectionBGTexturePath": "UIs/01_Common/14_CharacterCollect/BG_FishingVillage2_Collection"
+  },
+  {
+    "LinkedLobbyBannerId": 752,
+    "CharacterId": 20037,
+    "DevName": "CH0261",
+    "CollectionBGTexturePath": "UIs/01_Common/14_CharacterCollect/BG_WaterParkOutside_Collection"
+  }
+]
